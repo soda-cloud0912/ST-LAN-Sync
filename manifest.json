@@ -1,0 +1,11 @@
+﻿{
+    "display_name": "灞€鍩熺綉鍚屾 LAN Sync",
+    "loading_order": 200,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Antigravity",
+    "version": "1.0.0",
+    "homePage": "https://github.com/soda-cloud0912/ST-LAN-Sync"
+}
